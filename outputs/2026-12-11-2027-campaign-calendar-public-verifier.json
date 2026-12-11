@@ -1,0 +1,277 @@
+{
+  "passed": 54,
+  "total": 54,
+  "failed": [],
+  "checks": [
+    {
+      "name": "https://www.weglobalmarketing.com/blog/tiktok-shop-2027-marketing-calendar-us-brand-plan status",
+      "ok": true,
+      "detail": "200"
+    },
+    {
+      "name": "https://www.weglobalmarketing.com/blog/tiktok-shop-2027-marketing-calendar-us-brand-plan no-store",
+      "ok": true,
+      "detail": "no-store, max-age=0"
+    },
+    {
+      "name": "https://www.weglobalmarketing.com/blog/tiktok-shop-2027-marketing-calendar-us-brand-plan trilingual body",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "https://www.weglobalmarketing.com/blog/tiktok-shop-2027-marketing-calendar-us-brand-plan schema",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "https://www.weglobalmarketing.com/blog/tiktok-shop-2027-marketing-calendar-us-brand-plan FAQ",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "https://www.weglobalmarketing.com/blog/tiktok-shop-2027-marketing-calendar-us-brand-plan source boundary",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "https://www.weglobalmarketing.com/blog/tiktok-shop-2027-marketing-calendar-us-brand-plan CTA footer",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "https://www.weglobalmarketing.com/blog/tiktok-shop-2027-marketing-calendar-us-brand-plan?lang=zh status",
+      "ok": true,
+      "detail": "200"
+    },
+    {
+      "name": "https://www.weglobalmarketing.com/blog/tiktok-shop-2027-marketing-calendar-us-brand-plan?lang=zh no-store",
+      "ok": true,
+      "detail": "no-store, max-age=0"
+    },
+    {
+      "name": "https://www.weglobalmarketing.com/blog/tiktok-shop-2027-marketing-calendar-us-brand-plan?lang=zh trilingual body",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "https://www.weglobalmarketing.com/blog/tiktok-shop-2027-marketing-calendar-us-brand-plan?lang=zh schema",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "https://www.weglobalmarketing.com/blog/tiktok-shop-2027-marketing-calendar-us-brand-plan?lang=zh FAQ",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "https://www.weglobalmarketing.com/blog/tiktok-shop-2027-marketing-calendar-us-brand-plan?lang=zh source boundary",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "https://www.weglobalmarketing.com/blog/tiktok-shop-2027-marketing-calendar-us-brand-plan?lang=zh CTA footer",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "https://www.weglobalmarketing.com/ko/blog/tiktok-shop-2027-marketing-calendar-us-brand-plan status",
+      "ok": true,
+      "detail": "200"
+    },
+    {
+      "name": "https://www.weglobalmarketing.com/ko/blog/tiktok-shop-2027-marketing-calendar-us-brand-plan no-store",
+      "ok": true,
+      "detail": "no-store, max-age=0"
+    },
+    {
+      "name": "https://www.weglobalmarketing.com/ko/blog/tiktok-shop-2027-marketing-calendar-us-brand-plan trilingual body",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "https://www.weglobalmarketing.com/ko/blog/tiktok-shop-2027-marketing-calendar-us-brand-plan schema",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "https://www.weglobalmarketing.com/ko/blog/tiktok-shop-2027-marketing-calendar-us-brand-plan FAQ",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "https://www.weglobalmarketing.com/ko/blog/tiktok-shop-2027-marketing-calendar-us-brand-plan source boundary",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "https://www.weglobalmarketing.com/ko/blog/tiktok-shop-2027-marketing-calendar-us-brand-plan CTA footer",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "https://weglobalmarketing.com/blog/tiktok-shop-2027-marketing-calendar-us-brand-plan status",
+      "ok": true,
+      "detail": "200"
+    },
+    {
+      "name": "https://weglobalmarketing.com/blog/tiktok-shop-2027-marketing-calendar-us-brand-plan no-store",
+      "ok": true,
+      "detail": "no-store, max-age=0"
+    },
+    {
+      "name": "https://weglobalmarketing.com/blog/tiktok-shop-2027-marketing-calendar-us-brand-plan trilingual body",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "https://weglobalmarketing.com/blog/tiktok-shop-2027-marketing-calendar-us-brand-plan schema",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "https://weglobalmarketing.com/blog/tiktok-shop-2027-marketing-calendar-us-brand-plan FAQ",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "https://weglobalmarketing.com/blog/tiktok-shop-2027-marketing-calendar-us-brand-plan source boundary",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "https://weglobalmarketing.com/blog/tiktok-shop-2027-marketing-calendar-us-brand-plan CTA footer",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "https://weglobalmarketing.com/blog/tiktok-shop-2027-marketing-calendar-us-brand-plan?lang=zh status",
+      "ok": true,
+      "detail": "200"
+    },
+    {
+      "name": "https://weglobalmarketing.com/blog/tiktok-shop-2027-marketing-calendar-us-brand-plan?lang=zh no-store",
+      "ok": true,
+      "detail": "no-store, max-age=0"
+    },
+    {
+      "name": "https://weglobalmarketing.com/blog/tiktok-shop-2027-marketing-calendar-us-brand-plan?lang=zh trilingual body",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "https://weglobalmarketing.com/blog/tiktok-shop-2027-marketing-calendar-us-brand-plan?lang=zh schema",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "https://weglobalmarketing.com/blog/tiktok-shop-2027-marketing-calendar-us-brand-plan?lang=zh FAQ",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "https://weglobalmarketing.com/blog/tiktok-shop-2027-marketing-calendar-us-brand-plan?lang=zh source boundary",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "https://weglobalmarketing.com/blog/tiktok-shop-2027-marketing-calendar-us-brand-plan?lang=zh CTA footer",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "https://weglobalmarketing.com/ko/blog/tiktok-shop-2027-marketing-calendar-us-brand-plan status",
+      "ok": true,
+      "detail": "200"
+    },
+    {
+      "name": "https://weglobalmarketing.com/ko/blog/tiktok-shop-2027-marketing-calendar-us-brand-plan no-store",
+      "ok": true,
+      "detail": "no-store, max-age=0"
+    },
+    {
+      "name": "https://weglobalmarketing.com/ko/blog/tiktok-shop-2027-marketing-calendar-us-brand-plan trilingual body",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "https://weglobalmarketing.com/ko/blog/tiktok-shop-2027-marketing-calendar-us-brand-plan schema",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "https://weglobalmarketing.com/ko/blog/tiktok-shop-2027-marketing-calendar-us-brand-plan FAQ",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "https://weglobalmarketing.com/ko/blog/tiktok-shop-2027-marketing-calendar-us-brand-plan source boundary",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "https://weglobalmarketing.com/ko/blog/tiktok-shop-2027-marketing-calendar-us-brand-plan CTA footer",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "index rank one",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "three localized cards",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "sitemap /blog/tiktok-shop-2027-marketing-calendar-us-brand-plan",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "sitemap /blog/tiktok-shop-2027-marketing-calendar-us-brand-plan?lang=zh",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "sitemap /ko/blog/tiktok-shop-2027-marketing-calendar-us-brand-plan",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "llms trilingual entry",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "optimized en",
+      "ok": true,
+      "detail": "200 115931 37a5c36868e98b3b9236a34c45e94fa1fdf45561e4e0dacdb4c797cd609bfacc"
+    },
+    {
+      "name": "thumbs en",
+      "ok": true,
+      "detail": "200 34715 7430d338b6a139e6f83a179c44e413b517deb52326b5e6557fb9b5b7711d6360"
+    },
+    {
+      "name": "optimized zh",
+      "ok": true,
+      "detail": "200 112638 358f0ceef73182447e88d1d8ee492f47e1094e47c60b7bd4fb7698e4212f5dac"
+    },
+    {
+      "name": "thumbs zh",
+      "ok": true,
+      "detail": "200 34489 6ae82aa0c4c2e97a6d1b6d2d6f3efb8a26b0fd8219c333c783ec51b9159c5f18"
+    },
+    {
+      "name": "optimized ko",
+      "ok": true,
+      "detail": "200 108289 40c19050b079c9a9f5a912f2eae1e9253f25fb95faf115618bda92d93afa5b1c"
+    },
+    {
+      "name": "thumbs ko",
+      "ok": true,
+      "detail": "200 33248 d724a764e902bf07bb8e124e4b06c4155a2f5e686ebc3cff23aa4bab4ef1507e"
+    }
+  ]
+}

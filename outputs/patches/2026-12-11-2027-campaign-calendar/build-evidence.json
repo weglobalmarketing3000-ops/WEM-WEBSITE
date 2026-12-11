@@ -1,0 +1,92 @@
+{
+  "slug": "tiktok-shop-2027-marketing-calendar-us-brand-plan",
+  "generatedAt": "2026-12-11T20:02:46.989Z",
+  "sourceImage": "/Users/wendylin/.codex/generated_images/019fff9a-e2e3-7c92-809f-57be9f4c2b9b/exec-6d501a6e-3d40-44b4-b50a-cb5e65d613c1.png",
+  "files": [
+    {
+      "path": "blog/hero-tiktok-shop-2027-marketing-calendar-en-v1.png",
+      "bytes": 1848343,
+      "sha256": "f054fc1921165aec010ab09058e750351b3ff341e9b40bd0e8fbb20eb7886707"
+    },
+    {
+      "path": "blog/hero-tiktok-shop-2027-marketing-calendar-ko-v1.png",
+      "bytes": 1848926,
+      "sha256": "37a7f0140abeda178857cd5f0836d2be64e7c8d847562a0b2184bd1bdd63468b"
+    },
+    {
+      "path": "blog/hero-tiktok-shop-2027-marketing-calendar-zh-v1.png",
+      "bytes": 1850529,
+      "sha256": "ac5322028b366f7f81a4f8d86fa8492d107dfdba03a5915fb205f35738a750aa"
+    },
+    {
+      "path": "blog/tiktok-shop-2027-marketing-calendar-us-brand-plan.html",
+      "bytes": 61684,
+      "sha256": "f9233c8dbc3bb219972c8a2d5549e9e34682f60364f272d0058957da9c16f9d8"
+    },
+    {
+      "path": "blog/optimized/hero-tiktok-shop-2027-marketing-calendar-en-v1.jpg",
+      "bytes": 115931,
+      "sha256": "37a5c36868e98b3b9236a34c45e94fa1fdf45561e4e0dacdb4c797cd609bfacc"
+    },
+    {
+      "path": "blog/optimized/hero-tiktok-shop-2027-marketing-calendar-ko-v1.jpg",
+      "bytes": 108289,
+      "sha256": "40c19050b079c9a9f5a912f2eae1e9253f25fb95faf115618bda92d93afa5b1c"
+    },
+    {
+      "path": "blog/optimized/hero-tiktok-shop-2027-marketing-calendar-zh-v1.jpg",
+      "bytes": 112638,
+      "sha256": "358f0ceef73182447e88d1d8ee492f47e1094e47c60b7bd4fb7698e4212f5dac"
+    },
+    {
+      "path": "blog/thumbs/hero-tiktok-shop-2027-marketing-calendar-en-v1.jpg",
+      "bytes": 34715,
+      "sha256": "7430d338b6a139e6f83a179c44e413b517deb52326b5e6557fb9b5b7711d6360"
+    },
+    {
+      "path": "blog/thumbs/hero-tiktok-shop-2027-marketing-calendar-ko-v1.jpg",
+      "bytes": 33248,
+      "sha256": "d724a764e902bf07bb8e124e4b06c4155a2f5e686ebc3cff23aa4bab4ef1507e"
+    },
+    {
+      "path": "blog/thumbs/hero-tiktok-shop-2027-marketing-calendar-zh-v1.jpg",
+      "bytes": 34489,
+      "sha256": "6ae82aa0c4c2e97a6d1b6d2d6f3efb8a26b0fd8219c333c783ec51b9159c5f18"
+    },
+    {
+      "path": "ko/blog/tiktok-shop-2027-marketing-calendar-us-brand-plan.html",
+      "bytes": 61684,
+      "sha256": "f9233c8dbc3bb219972c8a2d5549e9e34682f60364f272d0058957da9c16f9d8"
+    },
+    {
+      "path": "BlogList.compiled.js",
+      "bytes": 201225,
+      "sha256": "7c2c71c5494010fa1d045244f4456fa5dbb42b58c3002774bd50408c1d129566"
+    },
+    {
+      "path": "BlogList.jsx",
+      "bytes": 174556,
+      "sha256": "164617a97ceaa064c4415461b9bb20badaebdb62a98896569370c02e854211e6"
+    },
+    {
+      "path": "blog.html",
+      "bytes": 11097,
+      "sha256": "79d15d281d71bdd74d7bd277bd52532081e47cb0e96160ae8fc035169c42ff7e"
+    },
+    {
+      "path": "sitemap.xml",
+      "bytes": 63437,
+      "sha256": "f00f7ced6ce6c610606d4b7dd455db276b8b840553ed1f5ea28ccd7798be026e"
+    },
+    {
+      "path": "llms.txt",
+      "bytes": 48650,
+      "sha256": "c958067d14b2043d741663b2094c2bef3a3a31f5c9880cdf18567413b2d7c864"
+    }
+  ],
+  "routes": [
+    "https://www.weglobalmarketing.com/blog/tiktok-shop-2027-marketing-calendar-us-brand-plan",
+    "https://www.weglobalmarketing.com/blog/tiktok-shop-2027-marketing-calendar-us-brand-plan?lang=zh",
+    "https://www.weglobalmarketing.com/ko/blog/tiktok-shop-2027-marketing-calendar-us-brand-plan"
+  ]
+}

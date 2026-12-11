@@ -1,0 +1,28 @@
+{
+  "task": "2027 TikTok Shop campaign calendar trilingual publication",
+  "source_thread": "01a266a7-2e6a-79c2-8cdb-2bcf1c875313",
+  "published_at": "2026-12-11T20:08:56Z",
+  "preview_deployment": "dpl_GahXU8n5E6NbwXySjQwnwQnYeanW",
+  "production_deployment": "dpl_AgmoKeVRnD9RjdmB1SxuMWY8Nx8B",
+  "production_url": "wem-website-m5ce279da-wem1.vercel.app",
+  "aliases": [
+    "www.weglobalmarketing.com",
+    "weglobalmarketing.com",
+    "wem-website-wem1.vercel.app"
+  ],
+  "routes": [
+    "https://www.weglobalmarketing.com/blog/tiktok-shop-2027-marketing-calendar-us-brand-plan",
+    "https://www.weglobalmarketing.com/blog/tiktok-shop-2027-marketing-calendar-us-brand-plan?lang=zh",
+    "https://www.weglobalmarketing.com/ko/blog/tiktok-shop-2027-marketing-calendar-us-brand-plan"
+  ],
+  "verification": {
+    "file": "outputs/2026-12-11-2027-campaign-calendar-public-verifier.json",
+    "passed": 54,
+    "total": 54,
+    "failed": 0,
+    "visual": "EN desktop plus EN/ZH/KO 390x844 mobile checked",
+    "both_domains": true
+  },
+  "publisher_state_changed": false,
+  "deployment_lock_released": true
+}
