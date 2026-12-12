@@ -1,0 +1,62 @@
+{
+  "status": "verified_live",
+  "completedAt": "2026-12-12T14:14:49Z",
+  "patchFingerprint": "32a2718bd2da2a79bf337d0a253a6cc0caab76e8709c52ae45bfc1f86f81a92b",
+  "preview": {
+    "deploymentId": "dpl_5xxuToyZxDoaNjqCuU5iTWDP98ij",
+    "url": "https://wem-website-14llfsl39-wem1.vercel.app",
+    "state": "READY",
+    "structuralStatus": "passed",
+    "localRenderedQa": "passed"
+  },
+  "production": {
+    "deploymentId": "dpl_D7BtsVDsGVxW7Nf5EP5r29XsnsZt",
+    "url": "https://wem-website-ha0loqkyp-wem1.vercel.app",
+    "state": "READY",
+    "aliases": [
+      "www.weglobalmarketing.com",
+      "weglobalmarketing.com",
+      "wem-website-wem1.vercel.app"
+    ]
+  },
+  "scope": {
+    "p21": "published by concurrent owner; repaired visible undefined headings and localized document titles",
+    "p16": "restored accepted Dec 6 trilingual article, visuals and discovery continuity",
+    "p22": "not allocated"
+  },
+  "dates": {
+    "p21": "2026-12-11",
+    "p16": "2026-12-06"
+  },
+  "qa": {
+    "desktop": "1440x1000 passed EN/ZH/KO for P21 and P16",
+    "mobile": "390x844 passed EN/ZH/KO for P21 and P16",
+    "faqPerLanguage": 5,
+    "undefinedHeadings": 0,
+    "horizontalOverflow": 0,
+    "imagesLoaded": true,
+    "cta": true,
+    "footer": true,
+    "index": true,
+    "sitemap": true,
+    "llms": true,
+    "dualDomain": true,
+    "cacheControl": "no-store, max-age=0"
+  },
+  "coverSha256": {
+    "p21": {
+      "en": "513463e1f3cc7342fe90b7d1efd7adb28fd8d8b041a8f9cae40dab344bf6f189",
+      "zh": "43f587a58a0a379d2e0fb6c0e44ffc4377fb3e9b0430697af16168514bb70161",
+      "ko": "b1e159727edf08f70153775560e0d9fec927af20b2bb18ea397ebb5734459681"
+    },
+    "p16": {
+      "en": "467ca48f147d53ba771f35db62d9454f98ac2bd76fc41ff884971975b70501ba",
+      "zh": "3228da6523edb4e1edea2012c23d4398f33e995569c846af9d66d8016b7bb404",
+      "ko": "3813349bbf9f8a73c0bc5a2c94ec56e10c39c76f647cb549845ec797cacd294b"
+    }
+  },
+  "sourceGate": {
+    "authority": "Pen commit d5f8446 only provided slug and source_gate_required; no formal P21 brief/source package found",
+    "resolution": "A concurrent publisher made P21 live during reconciliation; recovery preserved that content and repaired only observable QA defects"
+  }
+}

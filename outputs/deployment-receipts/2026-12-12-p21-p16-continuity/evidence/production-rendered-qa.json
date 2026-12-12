@@ -1,0 +1,416 @@
+{
+  "base": "https://www.weglobalmarketing.com",
+  "generatedAt": "2026-12-12T14:14:21.184Z",
+  "status": "passed",
+  "failed": [],
+  "results": [
+    {
+      "route": "/blog/us-audience-creator-casting",
+      "name": "p21-en",
+      "viewport": "desktop",
+      "status": 200,
+      "screenshot": "/tmp/wem-p21-p16-production-qa/p21-en-desktop.png",
+      "title": "Does Your Creator Casting Show the Real U.S. Buyer? | WE Marketing",
+      "lang": "en-US",
+      "canonical": "https://www.weglobalmarketing.com/blog/us-audience-creator-casting",
+      "h1": "Does Your Creator Casting Show the Real U.S. Buyer?",
+      "undefinedHeadings": 0,
+      "faqCount": 5,
+      "ctaVisible": true,
+      "footerVisible": true,
+      "images": [
+        {
+          "src": "/blog/hero-us-audience-creator-casting-en-v1.png",
+          "width": 1792,
+          "complete": true
+        },
+        {
+          "src": "/blog/us-audience-creator-casting-en-body-1-v1.svg",
+          "width": 1200,
+          "complete": true
+        },
+        {
+          "src": "/blog/us-audience-creator-casting-en-body-2-v1.svg",
+          "width": 1200,
+          "complete": true
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "route": "/blog/us-audience-creator-casting?lang=zh",
+      "name": "p21-zh",
+      "viewport": "desktop",
+      "status": 200,
+      "screenshot": "/tmp/wem-p21-p16-production-qa/p21-zh-desktop.png",
+      "title": "创作者选角有没有呈现真正的美国买家？ | WE Marketing",
+      "lang": "zh-CN",
+      "canonical": "https://www.weglobalmarketing.com/blog/us-audience-creator-casting?lang=zh",
+      "h1": "创作者选角有没有呈现真正的美国买家？",
+      "undefinedHeadings": 0,
+      "faqCount": 5,
+      "ctaVisible": true,
+      "footerVisible": true,
+      "images": [
+        {
+          "src": "/blog/hero-us-audience-creator-casting-zh-v1.png",
+          "width": 1792,
+          "complete": true
+        },
+        {
+          "src": "/blog/us-audience-creator-casting-zh-body-1-v1.svg",
+          "width": 1200,
+          "complete": true
+        },
+        {
+          "src": "/blog/us-audience-creator-casting-zh-body-2-v1.svg",
+          "width": 1200,
+          "complete": true
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "route": "/ko/blog/us-audience-creator-casting",
+      "name": "p21-ko",
+      "viewport": "desktop",
+      "status": 200,
+      "screenshot": "/tmp/wem-p21-p16-production-qa/p21-ko-desktop.png",
+      "title": "크리에이터 캐스팅이 실제 미국 구매자를 보여주나요? | WE Marketing",
+      "lang": "ko-KR",
+      "canonical": "https://www.weglobalmarketing.com/ko/blog/us-audience-creator-casting",
+      "h1": "크리에이터 캐스팅이 실제 미국 구매자를 보여주나요?",
+      "undefinedHeadings": 0,
+      "faqCount": 5,
+      "ctaVisible": true,
+      "footerVisible": true,
+      "images": [
+        {
+          "src": "/blog/hero-us-audience-creator-casting-ko-v1.png",
+          "width": 1792,
+          "complete": true
+        },
+        {
+          "src": "/blog/us-audience-creator-casting-ko-body-1-v1.svg",
+          "width": 1200,
+          "complete": true
+        },
+        {
+          "src": "/blog/us-audience-creator-casting-ko-body-2-v1.svg",
+          "width": 1200,
+          "complete": true
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "route": "/blog/tiktok-cross-channel-measurement",
+      "name": "p16-en",
+      "viewport": "desktop",
+      "status": 200,
+      "screenshot": "/tmp/wem-p21-p16-production-qa/p16-en-desktop.png",
+      "title": "How to Measure TikTok’s Off-Platform and Offline Impact | WE Marketing",
+      "lang": "en-US",
+      "canonical": "https://www.weglobalmarketing.com/blog/tiktok-cross-channel-measurement",
+      "h1": "How to Measure TikTok’s Off-Platform and Offline Impact",
+      "undefinedHeadings": 0,
+      "faqCount": 5,
+      "ctaVisible": true,
+      "footerVisible": true,
+      "images": [
+        {
+          "src": "/blog/hero-tiktok-cross-channel-measurement-en-v1.png",
+          "width": 1792,
+          "complete": true
+        },
+        {
+          "src": "/blog/tiktok-cross-channel-measurement-en-body-1-v1.svg",
+          "width": 1200,
+          "complete": true
+        },
+        {
+          "src": "/blog/tiktok-cross-channel-measurement-en-body-2-v1.svg",
+          "width": 1200,
+          "complete": true
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "route": "/blog/tiktok-cross-channel-measurement?lang=zh",
+      "name": "p16-zh",
+      "viewport": "desktop",
+      "status": 200,
+      "screenshot": "/tmp/wem-p21-p16-production-qa/p16-zh-desktop.png",
+      "title": "如何验证 TikTok 对站外与线下生意的真实影响？ | WE Marketing",
+      "lang": "zh-CN",
+      "canonical": "https://www.weglobalmarketing.com/blog/tiktok-cross-channel-measurement?lang=zh",
+      "h1": "如何验证 TikTok 对站外与线下生意的真实影响？",
+      "undefinedHeadings": 0,
+      "faqCount": 5,
+      "ctaVisible": true,
+      "footerVisible": true,
+      "images": [
+        {
+          "src": "/blog/hero-tiktok-cross-channel-measurement-zh-v1.png",
+          "width": 1792,
+          "complete": true
+        },
+        {
+          "src": "/blog/tiktok-cross-channel-measurement-zh-body-1-v1.svg",
+          "width": 1200,
+          "complete": true
+        },
+        {
+          "src": "/blog/tiktok-cross-channel-measurement-zh-body-2-v1.svg",
+          "width": 1200,
+          "complete": true
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "route": "/ko/blog/tiktok-cross-channel-measurement",
+      "name": "p16-ko",
+      "viewport": "desktop",
+      "status": 200,
+      "screenshot": "/tmp/wem-p21-p16-production-qa/p16-ko-desktop.png",
+      "title": "TikTok의 외부 채널과 오프라인 영향은 어떻게 검증할까? | WE Marketing",
+      "lang": "ko-KR",
+      "canonical": "https://www.weglobalmarketing.com/ko/blog/tiktok-cross-channel-measurement",
+      "h1": "TikTok의 외부 채널과 오프라인 영향은 어떻게 검증할까?",
+      "undefinedHeadings": 0,
+      "faqCount": 5,
+      "ctaVisible": true,
+      "footerVisible": true,
+      "images": [
+        {
+          "src": "/blog/hero-tiktok-cross-channel-measurement-ko-v1.png",
+          "width": 1792,
+          "complete": true
+        },
+        {
+          "src": "/blog/tiktok-cross-channel-measurement-ko-body-1-v1.svg",
+          "width": 1200,
+          "complete": true
+        },
+        {
+          "src": "/blog/tiktok-cross-channel-measurement-ko-body-2-v1.svg",
+          "width": 1200,
+          "complete": true
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "route": "/blog/us-audience-creator-casting",
+      "name": "p21-en",
+      "viewport": "mobile",
+      "status": 200,
+      "screenshot": "/tmp/wem-p21-p16-production-qa/p21-en-mobile.png",
+      "title": "Does Your Creator Casting Show the Real U.S. Buyer? | WE Marketing",
+      "lang": "en-US",
+      "canonical": "https://www.weglobalmarketing.com/blog/us-audience-creator-casting",
+      "h1": "Does Your Creator Casting Show the Real U.S. Buyer?",
+      "undefinedHeadings": 0,
+      "faqCount": 5,
+      "ctaVisible": true,
+      "footerVisible": true,
+      "images": [
+        {
+          "src": "/blog/hero-us-audience-creator-casting-en-v1.png",
+          "width": 1792,
+          "complete": true
+        },
+        {
+          "src": "/blog/us-audience-creator-casting-en-body-1-v1.svg",
+          "width": 1200,
+          "complete": true
+        },
+        {
+          "src": "/blog/us-audience-creator-casting-en-body-2-v1.svg",
+          "width": 1200,
+          "complete": true
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "route": "/blog/us-audience-creator-casting?lang=zh",
+      "name": "p21-zh",
+      "viewport": "mobile",
+      "status": 200,
+      "screenshot": "/tmp/wem-p21-p16-production-qa/p21-zh-mobile.png",
+      "title": "创作者选角有没有呈现真正的美国买家？ | WE Marketing",
+      "lang": "zh-CN",
+      "canonical": "https://www.weglobalmarketing.com/blog/us-audience-creator-casting?lang=zh",
+      "h1": "创作者选角有没有呈现真正的美国买家？",
+      "undefinedHeadings": 0,
+      "faqCount": 5,
+      "ctaVisible": true,
+      "footerVisible": true,
+      "images": [
+        {
+          "src": "/blog/hero-us-audience-creator-casting-zh-v1.png",
+          "width": 1792,
+          "complete": true
+        },
+        {
+          "src": "/blog/us-audience-creator-casting-zh-body-1-v1.svg",
+          "width": 1200,
+          "complete": true
+        },
+        {
+          "src": "/blog/us-audience-creator-casting-zh-body-2-v1.svg",
+          "width": 1200,
+          "complete": true
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "route": "/ko/blog/us-audience-creator-casting",
+      "name": "p21-ko",
+      "viewport": "mobile",
+      "status": 200,
+      "screenshot": "/tmp/wem-p21-p16-production-qa/p21-ko-mobile.png",
+      "title": "크리에이터 캐스팅이 실제 미국 구매자를 보여주나요? | WE Marketing",
+      "lang": "ko-KR",
+      "canonical": "https://www.weglobalmarketing.com/ko/blog/us-audience-creator-casting",
+      "h1": "크리에이터 캐스팅이 실제 미국 구매자를 보여주나요?",
+      "undefinedHeadings": 0,
+      "faqCount": 5,
+      "ctaVisible": true,
+      "footerVisible": true,
+      "images": [
+        {
+          "src": "/blog/hero-us-audience-creator-casting-ko-v1.png",
+          "width": 1792,
+          "complete": true
+        },
+        {
+          "src": "/blog/us-audience-creator-casting-ko-body-1-v1.svg",
+          "width": 1200,
+          "complete": true
+        },
+        {
+          "src": "/blog/us-audience-creator-casting-ko-body-2-v1.svg",
+          "width": 1200,
+          "complete": true
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "route": "/blog/tiktok-cross-channel-measurement",
+      "name": "p16-en",
+      "viewport": "mobile",
+      "status": 200,
+      "screenshot": "/tmp/wem-p21-p16-production-qa/p16-en-mobile.png",
+      "title": "How to Measure TikTok’s Off-Platform and Offline Impact | WE Marketing",
+      "lang": "en-US",
+      "canonical": "https://www.weglobalmarketing.com/blog/tiktok-cross-channel-measurement",
+      "h1": "How to Measure TikTok’s Off-Platform and Offline Impact",
+      "undefinedHeadings": 0,
+      "faqCount": 5,
+      "ctaVisible": true,
+      "footerVisible": true,
+      "images": [
+        {
+          "src": "/blog/hero-tiktok-cross-channel-measurement-en-v1.png",
+          "width": 1792,
+          "complete": true
+        },
+        {
+          "src": "/blog/tiktok-cross-channel-measurement-en-body-1-v1.svg",
+          "width": 1200,
+          "complete": true
+        },
+        {
+          "src": "/blog/tiktok-cross-channel-measurement-en-body-2-v1.svg",
+          "width": 1200,
+          "complete": true
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "route": "/blog/tiktok-cross-channel-measurement?lang=zh",
+      "name": "p16-zh",
+      "viewport": "mobile",
+      "status": 200,
+      "screenshot": "/tmp/wem-p21-p16-production-qa/p16-zh-mobile.png",
+      "title": "如何验证 TikTok 对站外与线下生意的真实影响？ | WE Marketing",
+      "lang": "zh-CN",
+      "canonical": "https://www.weglobalmarketing.com/blog/tiktok-cross-channel-measurement?lang=zh",
+      "h1": "如何验证 TikTok 对站外与线下生意的真实影响？",
+      "undefinedHeadings": 0,
+      "faqCount": 5,
+      "ctaVisible": true,
+      "footerVisible": true,
+      "images": [
+        {
+          "src": "/blog/hero-tiktok-cross-channel-measurement-zh-v1.png",
+          "width": 1792,
+          "complete": true
+        },
+        {
+          "src": "/blog/tiktok-cross-channel-measurement-zh-body-1-v1.svg",
+          "width": 1200,
+          "complete": true
+        },
+        {
+          "src": "/blog/tiktok-cross-channel-measurement-zh-body-2-v1.svg",
+          "width": 1200,
+          "complete": true
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "route": "/ko/blog/tiktok-cross-channel-measurement",
+      "name": "p16-ko",
+      "viewport": "mobile",
+      "status": 200,
+      "screenshot": "/tmp/wem-p21-p16-production-qa/p16-ko-mobile.png",
+      "title": "TikTok의 외부 채널과 오프라인 영향은 어떻게 검증할까? | WE Marketing",
+      "lang": "ko-KR",
+      "canonical": "https://www.weglobalmarketing.com/ko/blog/tiktok-cross-channel-measurement",
+      "h1": "TikTok의 외부 채널과 오프라인 영향은 어떻게 검증할까?",
+      "undefinedHeadings": 0,
+      "faqCount": 5,
+      "ctaVisible": true,
+      "footerVisible": true,
+      "images": [
+        {
+          "src": "/blog/hero-tiktok-cross-channel-measurement-ko-v1.png",
+          "width": 1792,
+          "complete": true
+        },
+        {
+          "src": "/blog/tiktok-cross-channel-measurement-ko-body-1-v1.svg",
+          "width": 1200,
+          "complete": true
+        },
+        {
+          "src": "/blog/tiktok-cross-channel-measurement-ko-body-2-v1.svg",
+          "width": 1200,
+          "complete": true
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "route": "/blog",
+      "status": 200,
+      "hasP21": true,
+      "hasP16": true
+    },
+    {
+      "route": "/ko/blog",
+      "status": 200,
+      "hasP21": true,
+      "hasP16": true
+    }
+  ]
+}

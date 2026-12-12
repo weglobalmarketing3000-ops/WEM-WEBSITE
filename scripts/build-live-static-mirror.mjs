@@ -4,8 +4,8 @@ import crypto from 'node:crypto';
 
 const root='/Users/wendylin/Downloads/WE Marketing Design System';
 const domain='https://www.weglobalmarketing.com';
-const mirror='/tmp/wem-live-static-20261211';
-const patch=path.join(root,'outputs/patches/2026-12-11-2027-campaign-calendar');
+const mirror=process.env.WEM_MIRROR_DIR||'/tmp/wem-live-static-20261211';
+const patch=process.env.WEM_MIRROR_PATCH||path.join(root,'outputs/patches/2026-12-11-2027-campaign-calendar');
 fs.rmSync(mirror,{recursive:true,force:true}); fs.mkdirSync(mirror,{recursive:true});
 const seen=new Set(), queue=[];
 function targetFor(url){const u=new URL(url);let p=decodeURIComponent(u.pathname);if(p==='/'||p==='')return 'index.html';if(p.endsWith('/'))p=p.slice(0,-1);if(!path.extname(p))p+='.html';return p.replace(/^\//,'')}
