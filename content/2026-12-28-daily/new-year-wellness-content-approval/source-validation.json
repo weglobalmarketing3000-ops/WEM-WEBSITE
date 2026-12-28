@@ -1,0 +1,16 @@
+{
+  "target": "P38 new-year-wellness-content-approval",
+  "daily_target": "2026-12-28",
+  "validated_at_pt": "2026-12-28T06:05:00-08:00",
+  "primary_source": "https://seller-us.tiktok.com/university/essay?knowledge_id=4545471832983342",
+  "capture": "outputs/2026-12-28-p38-source/health-content-official.html",
+  "capture_sha256": "1b0f93d9ff997f7042809756237fa1b90889467e09b2a89916254e98bb334f22",
+  "source_updated": "2026-10-30",
+  "applicability": {
+    "general": "Health-related listing and promotional-content guidance for sellers and creators; covers videos and LIVE streams.",
+    "us_only": "The qualified-creator Geo-Toggle instruction for OTC promotion is explicitly labeled Creator Guide (US Only).",
+    "not_claimed": "The update is not represented as a New Year policy, a universal interface requirement, legal advice, or a performance guarantee."
+  },
+  "duplicate_boundary": "P31 new-year-health-creator-brief-review addresses post-holiday merchandising and product selection. P38 is a pre-publication script approval and evidence-control system.",
+  "status": "source_validation_complete"
+}
